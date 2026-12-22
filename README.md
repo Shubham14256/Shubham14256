@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,100:22d3ee&height=190&section=header&text=Shubham%20Solat&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Reliable%20WhatsApp%20%26%20backend%20automation%20for%20healthcare&descSize=15&descAlignY=60" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,100:22d3ee&height=190&section=header&text=Shubham%20Solat&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Reliable%20WhatsApp%20and%20backend%20automation%20for%20healthcare&descSize=15&descAlignY=60" alt="header" />
 
 <a href="https://github.com/Shubham14256">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=I+build+reliable+WhatsApp+%2B+backend+systems;Node.js+%C2%B7+Java+%C2%B7+Next.js+%C2%B7+PostgreSQL;Builder+mindset%3A+I+ship%2C+test+and+fix+what+breaks;Open+to+SWE+internships+(India+%2F+remote)" alt="typing intro" />
