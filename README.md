@@ -31,7 +31,7 @@ My main project is **Shubhstra**, a WhatsApp platform for clinics that I built a
 
 Patients book appointments and get reminders on WhatsApp. Doctors run patients, queue and live chat from a dashboard, and can pause the bot to take over a conversation.
 
-**[▶ Watch the 57-second demo](PASTE_VIDEO_LINK)**· ** [Code] (https://github.com/Shubham14256/HealthCare_AI_Whatsapp_CRM_Platform)**
+**[▶ Watch the 57-second demo](PASTE_VIDEO_LINK)**· **[Code](https://github.com/Shubham14256/HealthCare_AI_Whatsapp_CRM_Platform)**
 
 
 <img width="300" height="533" alt="demo" src="https://github.com/user-attachments/assets/5451f417-3f23-4bbf-bdc4-fbfa72c7d37b" />
